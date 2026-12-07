@@ -510,9 +510,9 @@ def ejecutar_optimizacion_por_target_roi(df_curvas, target_roi, meses_con_activi
 # ==============================================================================
 # TABS DE NAVEGACIÓN (3 PESTAÑAS)
 # ==============================================================================
-tab_results, tab_input, tab_opt = st.tabs([
-    "📁 Información Input (Data de Entrada)",
+tab_input, tab_results, tab_opt = st.tabs([
     "🏆 Resultados MiA (Contribución y ROI)", 
+    "📁 Información Input (Data de Entrada)",
     "⚡ Media Optimization (Optimizador S-Curve)"
 ])
 
